@@ -1,5 +1,5 @@
 # Java-Variables
-# Variables in Java – Part 1
+# Variables in Java
 
 A **variable** is a named memory location used to store data. Every variable in Java has a **data type, name, and value**.
 
